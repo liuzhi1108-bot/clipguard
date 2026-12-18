@@ -1,0 +1,8 @@
+[package]
+name = "clipguard"
+version = "0.2.0"
+edition = "2021"
+description = "Zero-dependency local reversible privacy redaction CLI for sharing logs & configs with cloud LLMs safely"
+license = "MIT"
+
+[dependencies]
